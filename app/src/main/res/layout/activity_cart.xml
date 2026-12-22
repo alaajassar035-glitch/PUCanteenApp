@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="#FAF7F0">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="My Shopping Cart"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="#245C48"
+        android:layout_marginBottom="10dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Review your selected food"
+        android:textSize="14sp"
+        android:textColor="#26332D"
+        android:layout_marginBottom="20dp"/>
+
+    <ListView
+        android:id="@+id/lvCart"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="#A8C9AD"
+        android:dividerHeight="1dp"/>
+
+    <TextView
+        android:id="@+id/tvCartTotal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Grand Total: Rp 0"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#245C48"
+        android:paddingTop="20dp"
+        android:paddingBottom="15dp"/>
+
+    <Button
+        android:id="@+id/btnCheckout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="PROCEED TO CHECKOUT"
+        android:textAllCaps="false"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#245C48"/>
+
+    <!-- Back to Home Button -->
+    <Button
+        android:id="@+id/btnBackHome"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="← Back to Home"
+        android:textAllCaps="false"
+        android:textColor="#245C48"
+        android:backgroundTint="#EAF1E9"
+        android:layout_marginTop="10dp"/>
+
+</LinearLayout>

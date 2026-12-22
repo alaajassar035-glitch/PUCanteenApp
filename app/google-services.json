@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "989184223124",
+    "project_id": "pucanteenapp",
+    "storage_bucket": "pucanteenapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:989184223124:android:ceaded81cb582e2432d181",
+        "android_client_info": {
+          "package_name": "com.example.pucanteenapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDoT-RrDfQR6NMA58hZIuJChurDePBXhjs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

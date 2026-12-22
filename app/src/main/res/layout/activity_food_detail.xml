@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#FAF7F0">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Food Details"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="#245C48"
+        android:layout_marginBottom="30dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Food Name"
+        android:textSize="14sp"
+        android:textColor="#26332D"/>
+
+    <TextView
+        android:id="@+id/tvFoodName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ayam Geprek"
+        android:textSize="23sp"
+        android:textStyle="bold"
+        android:textColor="#245C48"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:id="@+id/tvCategory"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Category: Rice"
+        android:textSize="16sp"
+        android:textColor="#26332D"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:id="@+id/tvPrice"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Price: Rp 18,000"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#245C48"
+        android:layout_marginBottom="30dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Select Quantity"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#26332D"/>
+
+    <SeekBar
+        android:id="@+id/seekQuantity"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:max="10"
+        android:progress="1"
+        android:progressTint="#245C48"
+        android:thumbTint="#245C48"/>
+
+    <TextView
+        android:id="@+id/tvQuantity"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Quantity: 1"
+        android:textSize="16sp"
+        android:textColor="#26332D"
+        android:layout_marginTop="12dp"/>
+
+    <TextView
+        android:id="@+id/tvTotalPrice"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Total: Rp 18,000"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#245C48"
+        android:layout_marginTop="20dp"/>
+
+    <Button
+        android:id="@+id/btnConfirmQuantity"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Confirm Quantity"
+        android:textAllCaps="false"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#245C48"
+        android:layout_marginTop="30dp"/>
+
+</LinearLayout>
